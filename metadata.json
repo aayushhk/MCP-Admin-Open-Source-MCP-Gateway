@@ -1,0 +1,8 @@
+{
+  "name": "MCP Admin Gateway",
+  "description": "Pause \u0026 Play Gateway dashboard for managing LLM tool execution with human-in-the-loop approvals, sandbox vaults, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

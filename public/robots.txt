@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /pricing
+Allow: /docs
+Allow: /integrations
+Allow: /our-integrations
+Allow: /privacy
+Allow: /terms
+
+Sitemap: https://ais-pre-snhlkczvxjlw5ljka4jmzc-419638446265.asia-southeast1.run.app/sitemap.xml
